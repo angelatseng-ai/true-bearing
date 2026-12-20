@@ -162,9 +162,13 @@
   .walk2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 40px; align-items: center; }
   @media (max-width: 760px) { .walk2 { grid-template-columns: 1fr; } }
   .checks { list-style: none; padding: 0; margin: 0; }
-  .checks li { position: relative; padding: 10px 0 10px 40px; font-size: 1.15rem; border-bottom: 1px solid #d4c4a3; }
+  .checks li { position: relative; padding: 11px 0 11px 42px; font-size: 1.25rem; border-bottom: 1px solid #d4c4a3; }
+  .checks.two { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column; column-gap: 56px; }
+  @media (max-width: 760px) { .checks.two { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
+  blockquote.walkq { margin: 40px auto 0; max-width: 900px; text-align: center; }
+  @media (max-width: 760px) { blockquote.walkq { padding: 28px 24px; font-size: 1.6rem; } }
   .checks li::before { content: "✓"; position: absolute; left: 0; top: 8px; width: 28px; height: 28px; border-radius: 50%; background: var(--bush); color: #fffaf0; text-align: center; line-height: 28px; font-size: .9rem; }
-  blockquote { margin: 0; padding: 30px 32px; background: var(--night); color: #f6e3bd; border-radius: 14px; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.25; }
+  blockquote { margin: 0; padding: 40px 44px; background: var(--night); color: #f6e3bd; border-radius: 14px; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.22; }
   h2.two { font-size: clamp(1.7rem, 3.2vw, 2.35rem); }
   h2.two span { display: block; }
   @media (min-width: 820px) { h2.two span { white-space: nowrap; } }
@@ -305,10 +309,8 @@
 
 <section class="weeks">
   <div class="wrap">
-    <div class="walk2">
-      <div>
-        <div class="kicker">You'll walk away with</div>
-        <ul class="checks">
+    <h2>You'll walk away with</h2>
+    <ul class="checks two">
           <li>Structure and accountability every week</li>
           <li>Peers who get it and keep you going</li>
           <li>Tools you can keep using on your own, long after the six weeks end</li>
@@ -316,9 +318,7 @@
           <li>A story for interviews, practiced out loud</li>
           <li>The courage to keep going, and steadiness when you hear no</li>
         </ul>
-      </div>
-      <blockquote>You already know where to find the frameworks. What's missing are the structure, accountability, and not doing this alone.</blockquote>
-    </div>
+    <blockquote class="walkq">You already know where to find the frameworks. What's missing are the structure, accountability, and not doing this alone.</blockquote>
     <p style="margin-top:34px;text-align:center"><a class="btn" href="#join">Reserve a founding spot</a></p>
   </div>
 </section>
