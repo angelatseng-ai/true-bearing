@@ -124,13 +124,15 @@
   .shift .from { color: #b9b39a; text-decoration: line-through; text-decoration-color: rgba(233,179,95,.6); }
   .shift .arrow { color: var(--sun); }
   .shift .to { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; font-style: italic; color: #fff4df; line-height: 1.25; }
-  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin-top: 26px; }
-  .tier { border: 1px solid rgba(233,179,95,.35); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; }
+  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); column-gap: 16px; row-gap: 16px; margin-top: 26px; }
+  .tier { border: 1px solid rgba(233,179,95,.35); border-radius: 12px; padding: 24px; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
+  .tier .after:empty { margin: 0; }
   .tier.main { background: rgba(233,179,95,.12); border-color: var(--sun); }
   .tier .after { color: #f3d58c; font-size: .95rem; font-weight: 600; margin: 4px 0 2px; letter-spacing: .01em; }
   .tier h3 { color: #f6d9a3; margin: 0; font-size: 1.95rem; font-weight: 600; line-height: 1.1; }
-  .tier .amt { font-family: "Cormorant Garamond", Georgia, serif; font-size: 3.2rem; line-height: 1.1; color: var(--sun); }
-  .tier p { flex: 1; font-size: .95rem; }
+  .tier .amt { white-space: nowrap; font-family: "Cormorant Garamond", Georgia, serif; font-size: 3.2rem; line-height: 1.1; color: var(--sun); }
+  .tier p { font-size: .95rem; margin: 14px 0 18px; }
+  .tier .btn { align-self: end; }
   .tier .btn { text-align: center; padding-left: 14px; padding-right: 14px; font-size: .95rem; }
   .sun { font-weight: 600; color: #c07a1c; background: linear-gradient(180deg, #e0a632 15%, #c8741f 60%, #a9521c 95%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding-bottom: .08em; }
   .about p { font-size: 1.2rem; }
@@ -355,6 +357,7 @@
       <div class="tier">
         <h3>Scholarship</h3>
         <div class="amt">$350</div>
+        <div class="after" aria-hidden="true"></div>
         <p>If the founding rate is a real stretch. Limited spots, honor system.</p>
         <a class="btn ghost" href="mailto:[YOUR_EMAIL]?subject=Scholarship%20spot">Request a scholarship</a>
       </div>
