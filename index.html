@@ -59,7 +59,7 @@
   .quote p.display { font-size: clamp(1.6rem, 3.4vw, 2.3rem); max-width: 820px; margin: 0 auto; font-style: italic; }
 
   .beliefs { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
-  .beliefs span { background: var(--dust); padding: 9px 16px; border-radius: 999px; font-style: italic; color: var(--muted); }
+  .beliefs span { background: #d9822b; color: #fffaf0; padding: 10px 18px; border-radius: 999px; font-style: italic; font-weight: 600; box-shadow: 0 2px 6px rgba(160,80,20,.18); }
 
   .dusk { background: var(--dust); }
 
@@ -137,6 +137,10 @@
   .checks li { position: relative; padding: 10px 0 10px 40px; font-size: 1.15rem; border-bottom: 1px solid #d4c4a3; }
   .checks li::before { content: "✓"; position: absolute; left: 0; top: 8px; width: 28px; height: 28px; border-radius: 50%; background: var(--bush); color: #fffaf0; text-align: center; line-height: 28px; font-size: .9rem; }
   blockquote { margin: 0; padding: 30px 32px; background: var(--night); color: #f6e3bd; border-radius: 14px; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.25; }
+  h2.two { font-size: clamp(1.7rem, 3.2vw, 2.35rem); }
+  h2.two span { display: block; }
+  @media (min-width: 820px) { h2.two span { white-space: nowrap; } }
+  .clue { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 600; font-size: clamp(1.6rem, 3.2vw, 2.2rem); line-height: 1.2; color: #a3521f; margin: 0 0 22px; }
   details { border-bottom: 1px solid #d4c4a3; padding: 18px 0; }
   summary { cursor: pointer; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.4rem; color: var(--bush); }
   details p { margin: 10px 0 0; color: var(--muted); }
@@ -179,8 +183,8 @@
 
 <section>
   <div class="wrap narrow">
-    <h2>There's the job you "should" want. Then there's the work that's calling you.</h2>
-    <p>What lights you up isn't a luxury. It's a clue.</p>
+    <h2 class="two"><span>There's the job you "should" want.</span> <span>Then there's the work that's calling you.</span></h2>
+    <p class="clue">What lights you up isn't a luxury. It's a clue.</p>
     <div class="beliefs">
       <span>"I'm embarrassed how much I want this."</span>
       <span>"I should be targeting management."</span>
