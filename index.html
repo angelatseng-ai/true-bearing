@@ -176,7 +176,9 @@
   .checks.two { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column; column-gap: 56px; }
   @media (max-width: 760px) { .checks.two { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; } }
   blockquote.walkq { margin: 40px auto 0; max-width: none; text-align: center; padding: 26px 28px; background: none; color: var(--bush); border-top: 2px solid #d9a441; border-bottom: 2px solid #d9a441; border-radius: 0; }
-  @media (min-width: 761px) { blockquote.walkq { font-size: min(calc((100vw - 100px) / 27.5), 2.2rem); } blockquote.walkq span { display: block; white-space: nowrap; } }
+  blockquote.walkq { font-style: normal; font-weight: 600; }
+  blockquote.walkq span { color: #c8741f; background: linear-gradient(180deg, #e0a632 10%, #c8741f 55%, #a9521c 95%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; padding-bottom: .06em; }
+  @media (min-width: 761px) { blockquote.walkq { font-size: min(calc((100vw - 100px) / 29.8), 2.02rem); } blockquote.walkq span { display: block; white-space: nowrap; } }
   @media (max-width: 760px) { blockquote.walkq { padding: 28px 24px; font-size: 1.6rem; } }
   .checks li::before { content: "✓"; position: absolute; left: 0; top: 8px; width: 28px; height: 28px; border-radius: 50%; background: #5f7a3a; color: #fff; font-weight: 700; text-align: center; line-height: 28px; font-size: .9rem; }
   blockquote { margin: 0; padding: 40px 44px; background: var(--night); color: #f6e3bd; border-radius: 14px; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.22; }
