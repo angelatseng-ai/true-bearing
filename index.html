@@ -90,6 +90,7 @@
   .join h2 { color: #fff4df; }
   .jfacts { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 1.1rem; color: #f6d9a3; margin: 4px 0 18px; }
   .jfacts span + span::before { content: "•"; color: var(--sun); margin-right: 14px; }
+  .amt .val { font-family: Karla, sans-serif; font-size: .95rem; color: #d8c7a3; font-weight: 400; vertical-align: middle; }
   .jscale { color: #d8c7a3; margin: 0; }
   .price-card { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   @media (max-width: 760px) { .price-card { grid-template-columns: 1fr; } }
@@ -325,14 +326,14 @@
       </div>
       <div class="tier main">
         <h3>Founding rate</h3>
-        <div class="amt">$500</div>
+        <div class="amt">$500 <span class="val">(a $1,500 value)</span></div>
         <p>The full six-week cohort.</p>
         <a class="btn" href="[STRIPE_LINK_500]">Reserve my spot</a>
       </div>
       <div class="tier">
         <h3>Cohort + 1:1</h3>
         <div class="amt">$750</div>
-        <p>The cohort plus two private sessions with Angela.</p>
+        <p>The cohort plus two private 60-minute sessions with Angela (a $500 value).</p>
         <a class="btn ghost" href="[STRIPE_LINK_750]">Reserve with 1:1s</a>
       </div>
     </div>
