@@ -1,0 +1,8 @@
+.git
+.github
+.gitignore
+wrangler.jsonc
+.assetsignore
+*.md
+index-long-version.html
+node_modules
