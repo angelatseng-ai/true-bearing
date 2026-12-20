@@ -128,9 +128,12 @@
   .tier { border: 1px solid rgba(233,179,95,.35); border-radius: 12px; padding: 24px; display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; align-content: start; }
   .tier .after:empty { margin: 0; }
   .tier.main { background: rgba(233,179,95,.12); border-color: var(--sun); }
-  .tier .after { color: #f3d58c; font-size: .95rem; font-weight: 600; margin: 4px 0 2px; letter-spacing: .01em; }
+  .tier .after { white-space: nowrap; color: #f3d58c; font-size: .95rem; font-weight: 600; margin: 4px 0 2px; letter-spacing: .01em; }
   .tier h3 { color: #f6d9a3; margin: 0; font-size: 1.95rem; font-weight: 600; line-height: 1.1; }
   .tier .amt { white-space: nowrap; font-family: "Cormorant Garamond", Georgia, serif; font-size: 3.2rem; line-height: 1.1; color: var(--sun); }
+  @media (max-width: 1060px) { .tier .amt { font-size: 2.85rem; } }
+  @media (max-width: 760px) { .tier .amt { font-size: 3.2rem; } }
+  @media (max-width: 370px) { .tier .amt { font-size: 2.7rem; } }
   .tier p { font-size: .95rem; margin: 14px 0 18px; }
   .tier .btn { align-self: end; }
   .tier .btn { text-align: center; padding-left: 14px; padding-right: 14px; font-size: .95rem; }
@@ -364,14 +367,14 @@
       <div class="tier main">
         <h3>Founding rate</h3>
         <div class="amt">$500 <span class="val">($1,500 value)</span></div>
-        <div class="after">Through Monday, Jan 4. $600 after.</div>
+        <div class="after">Thru Monday, Jan 4. $600 after.</div>
         <p>The full six-week cohort.</p>
         <a class="btn" href="[STRIPE_LINK_500]">Reserve my spot</a>
       </div>
       <div class="tier">
         <h3>Founding + 2x 1:1</h3>
         <div class="amt">$750</div>
-        <div class="after">Through Monday, Jan 4. $900 after.</div>
+        <div class="after">Thru Monday, Jan 4. $900 after.</div>
         <p>The cohort plus two private 60-minute sessions with Angela ($500 value).</p>
         <a class="btn ghost" href="[STRIPE_LINK_750]">Reserve cohort with 1:1s</a>
       </div>
