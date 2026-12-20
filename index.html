@@ -90,7 +90,8 @@
   .join h2 { color: #fff4df; }
   .jfacts { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 1.1rem; color: #f6d9a3; margin: 4px 0 18px; }
   .jfacts span + span::before { content: "•"; color: var(--sun); margin-right: 14px; }
-  .amt .val { display: inline-block; font-size: .55em; color: #e9d3a6; font-weight: 500; font-style: italic; margin-left: 8px; white-space: nowrap; }
+  .amt .val { display: inline-block; font-size: .55em; color: var(--sun); font-weight: 500; margin-left: 8px; white-space: nowrap; }
+  .tier h3 { font-variant-numeric: lining-nums; }
   .jscale { color: #d8c7a3; margin: 0; }
   .price-card { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   @media (max-width: 760px) { .price-card { grid-template-columns: 1fr; } }
@@ -325,7 +326,7 @@
       </div>
       <div class="tier main">
         <h3>Founding rate</h3>
-        <div class="amt">$500 <span class="val">a $1,500 value</span></div>
+        <div class="amt">$500 <span class="val">($1,500 value)</span></div>
         <p>The full six-week cohort.</p>
         <a class="btn" href="[STRIPE_LINK_500]">Reserve my spot</a>
       </div>
