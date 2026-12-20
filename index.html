@@ -380,9 +380,9 @@
       <summary>What time are the sessions?</summary>
       <p>Tuesdays, 90 minutes on Zoom, at a time we set together once the founding group is in. When you register, you'll vote for your first and second choice:</p>
       <ul class="times" style="padding-left:20px;color:var(--muted)">
-        <li data-pt="10:30">10:30 AM to 12 PM Pacific</li>
-        <li data-pt="14:00">2 to 3:30 PM Pacific</li>
-        <li data-pt="17:00">5 to 6:30 PM Pacific</li>
+        <li data-pt="10:30">10:30 AM to 12 PM PST (1:30 to 3 PM EST)</li>
+        <li data-pt="14:00">2 to 3:30 PM PST (5 to 6:30 PM EST)</li>
+        <li data-pt="17:00">5 to 6:30 PM PST (8 to 9:30 PM EST)</li>
       </ul>
     </details>
     <details>
@@ -407,11 +407,11 @@
     </details>
     <details>
       <summary>Is this therapy?</summary>
-      <p>No. Coaching looks forward and isn't a substitute for mental health care. If something comes up that needs more support, I'll say so.</p>
+      <p>No. Coaching looks forward and isn't a substitute for mental health care. If you need that kind of support, please seek a qualified medical professional.</p>
     </details>
     <details>
       <summary>What stays private?</summary>
-      <p>In our first session, everyone agrees to share their own experience freely but keep others' stories within the group. I keep what you share confidential, except where someone's safety or the law requires otherwise. Sessions are recorded for the group only. If you're coached live, you can ask me to pause the recording at any time. Pair work isn't recorded.</p>
+      <p>In our first session, we'll discuss what confidentiality means and what stays private within the group. I keep what you share confidential, except where someone's safety or the law requires otherwise. Sessions are recorded for the group only. If you're coached live, you can ask me to pause the recording at any time. Pair work isn't recorded.</p>
     </details>
     <details>
       <summary>What approaches do you draw on?</summary>
@@ -419,7 +419,7 @@
     </details>
     <details>
       <summary>What's your refund policy?</summary>
-      <p>Full refund anytime before we start. If after the first session it's not for you, tell me before session 2 (Jan 26) and I'll refund you in full. After that, the group is set, so refunds won't be available.</p>
+      <p>Full refund anytime before we start (minus Stripe processing fees). If after the first session it's not for you, let me know in writing before session 2 (Jan 26, 2027) and I'll refund you in full. The refund period closes after that.</p>
     </details>
   </div>
 </section>
@@ -433,8 +433,8 @@
 
 <script>
 {
-  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
-  if (!/Los_Angeles|Vancouver|Tijuana|Pacific/.test(tz)) {
+  const off = new Date(2027, 0, 19).getTimezoneOffset();
+  if (off !== 480 && off !== 300) {
     const fmt = new Intl.DateTimeFormat(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' });
     for (const li of document.querySelectorAll('.times li')) {
       const [h, m] = li.dataset.pt.split(':').map(Number);
@@ -442,7 +442,7 @@
       const start = new Date(Date.UTC(2027, 0, 19, h + 8, m));
       const end = new Date(start.getTime() + 90 * 60000);
       const span = document.createElement('span');
-      span.textContent = ' (' + fmt.format(start) + ' to ' + new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(end) + ' your time)';
+      span.textContent = ' · ' + fmt.format(start) + ' to ' + new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit' }).format(end) + ' your time';
       li.appendChild(span);
     }
   }
