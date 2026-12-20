@@ -99,6 +99,8 @@
   .wk p { margin: 0; color: var(--muted); font-size: .95rem; }
   .green { background: var(--bush); color: #efe6cf; }
   .green h2 { color: #fff4df; }
+  .green h2.oneline { font-size: clamp(1.6rem, 3.2vw, 2.25rem); }
+  @media (min-width: 760px) { .green h2.oneline { white-space: nowrap; } }
   .shift { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 0; border-top: 1px solid rgba(239,230,207,.18); }
   .shift .from { color: #b9b39a; text-decoration: line-through; text-decoration-color: rgba(233,179,95,.6); }
   .shift .arrow { color: var(--sun); }
@@ -171,8 +173,7 @@
 
 <section class="green">
   <div class="wrap narrow">
-    <div class="kicker" style="color:var(--sun)">Heard in taster sessions</div>
-    <h2>What people said by the end of a taster session</h2>
+    <h2 class="oneline">What people said by the end of a taster session</h2>
     <div class="shift solo"><span class="to">"I came in defeated. Now I can see ways to make it happen."</span></div><div class="shift solo"><span class="to">"If I think it's easy, it can be easy."</span></div><div class="shift solo"><span class="to">"One no doesn't mean no from every company."</span></div><div class="shift solo"><span class="to">"It validates the work I've already been doing."</span></div><div class="shift solo"><span class="to">"I left feeling calmer and more grounded."</span></div>
   </div>
 </section>
