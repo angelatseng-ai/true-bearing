@@ -6,6 +6,16 @@
 <title>True Bearing · Your next role, from the inside out</title>
 <link rel="canonical" href="https://withangelatseng.com/">
 <meta name="claude:search" content="Draft one-page offer website for a six-week founding coaching cohort for people in career transition. Visitors read who it is for, the week-by-week journey, session format, coach bio, price and FAQ, then reserve a spot. Warm morning-light safari landing page with an illustrated lush green valley and silver river and paw-print trail, like a course sales page.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://withangelatseng.com/">
+<meta property="og:site_name" content="True Bearing">
+<meta property="og:title" content="True Bearing · Your next role, from the inside out">
+<meta property="og:description" content="A 6-week coaching cohort for people in career transition, with Angela Tseng. Starts Tuesday, January 19, 2027.">
+<meta property="og:image" content="https://withangelatseng.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="True Bearing: Your next role, from the inside out, over a sunlit green valley with a river">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A 6-week coaching cohort for people in career transition. Find your own compass, not a job map. Starts Tuesday, January 19, 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
@@ -112,6 +122,14 @@
   .terms-note { text-align: center; color: #d8c7a3; font-size: 1rem; margin: 22px 0 0; }
   .terms-note a { color: #f6d9a3; }
   .jscale { color: #d8c7a3; margin: 0; }
+  @media (max-width: 600px) {
+    .join h2 { font-size: clamp(1.45rem, 6.6vw, 1.9rem); white-space: nowrap; }
+    .jfacts { display: grid; grid-template-columns: auto auto; justify-content: start; gap: 6px 22px; font-size: 1rem; }
+    .jfacts span { white-space: nowrap; }
+    .jfacts span + span::before { content: none; }
+  }
+  @media (max-width: 400px) { .jfacts { font-size: .92rem; column-gap: 16px; } }
+  @media (max-width: 355px) { .jfacts { grid-template-columns: auto; } }
   .price-card { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
   @media (max-width: 760px) { .price-card { grid-template-columns: 1fr; } }
   .price { font-family: "Cormorant Garamond", Georgia, serif; font-size: 5rem; line-height: 1; color: var(--sun); }
@@ -139,7 +157,7 @@
   .tier h3 { color: #f6d9a3; margin: 0 0 10px; font-size: 1.95rem; font-weight: 600; line-height: 1.1; }
   .tier .amt { white-space: nowrap; font-family: "Cormorant Garamond", Georgia, serif; font-size: 3.2rem; line-height: 1.1; color: var(--sun); }
   @media (max-width: 1060px) { .tier .amt { font-size: 2.85rem; } .tier .after { font-size: .82rem; } .tier { padding-left: 22px; padding-right: 22px; } }
-  @media (max-width: 760px) { .tier { padding-left: 30px; padding-right: 30px; } }
+  @media (max-width: 760px) { .tier { padding: 28px 24px 24px; } }
   @media (max-width: 760px) { .tier .amt { font-size: 3.2rem; } .tier .after { font-size: .9rem; } }
   @media (max-width: 370px) { .tier .amt { font-size: 2.7rem; } .tier .after { font-size: .82rem; } .tier { padding-left: 20px; padding-right: 20px; } }
   .tier p { font-size: 1rem; line-height: 1.6; margin: 20px 0 30px; }
