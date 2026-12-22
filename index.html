@@ -143,6 +143,9 @@
   .green { background: var(--bush); color: #efe6cf; }
   .green h2 { color: #fff4df; }
   .beliefs.after span { background: #7a984e; color: #ffffff; text-shadow: 0 1px 2px rgba(0,0,0,.25); border: 0; box-shadow: 0 2px 6px rgba(0,0,0,.18); }
+  .beliefs .brk { display: none; }
+  @media (min-width: 900px) { .beliefs:not(.after) .brk { display: block; flex-basis: 100%; height: 0; margin-top: -10px; } }
+  @media (min-width: 1300px) { .beliefs.after { margin-left: -62px; margin-right: -62px; } .beliefs.after span { font-size: 16px; padding: 10px 16px; } .beliefs.after .brk { display: block; flex-basis: 100%; height: 0; margin-top: -10px; } }
   .green h2.oneline { font-size: clamp(1.6rem, 3.2vw, 2.25rem); }
   @media (min-width: 760px) { .green h2.oneline { white-space: nowrap; } }
   .shift { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 16px 0; border-top: 1px solid rgba(239,230,207,.18); }
@@ -252,11 +255,13 @@
   <div class="wrap centered" style="max-width:1120px">
     <h2 class="two"><span>There's the job you "should" want.</span> <span>Then there's the work that's calling you.</span></h2>
     <div class="beliefs">
-      <span>"I'm embarrassed how much I want this."</span>
-      <span>"I should be targeting management."</span>
-      <span>"I'm just a generalist."</span>
-      <span>"I just need a job."</span>
-      <span>"I don't have the experience."</span>
+      <span>I'm embarrassed how much I want this.</span>
+      <span>I just need a job.</span>
+      <span>I don't have the experience.</span>
+      <i class="brk" aria-hidden="true"></i>
+      <span>I should be targeting management.</span>
+      <span>I'm just a generalist.</span>
+      <span>I've been tired for a long time.</span>
     </div>
     <p class="clue clue2"><span class="ember">What lights you up isn't a luxury. It's a clue.</span></p>
     <p class="display follow"><span class="sun">Follow those clues to your true bearing.</span></p>
@@ -275,13 +280,15 @@
 
 <section class="green">
   <div class="wrap centered" style="max-width:1120px">
-    <h2 class="oneline">What people said after a single session</h2>
+    <h2 class="oneline">What people noticed after a single session</h2>
     <div class="beliefs after">
-      <span>"I came in defeated. Now I can see ways to make it happen."</span>
-      <span>"If I think it's easy, it can be easy."</span>
-      <span>"One no doesn't mean no from every company."</span>
-      <span>"It validates the work I've already been doing."</span>
-      <span>"I left feeling calmer and more grounded."</span>
+      <span>I came in defeated. Now I can see ways to make it happen.</span>
+      <span>If I think it's easy, it can be easy.</span>
+      <span>I left feeling calmer and more grounded.</span>
+      <i class="brk" aria-hidden="true"></i>
+      <span>One no doesn't mean no from every company.</span>
+      <span>It validates the work I've already been doing.</span>
+      <span>Concrete next steps gave me more confidence.</span>
     </div>
   </div>
 </section>
